@@ -29,6 +29,10 @@ aside{height:calc(min(84vw,40svh) + 88px);align-items:start;flex:none}
 #projects{padding-bottom:clamp(120px,31svh,440px)}
 @media(max-width:760px){#projects{padding-bottom:85px}.story{margin-bottom:65px}}
 @media(max-width:760px) and (max-height:570px){.journey{display:grid;grid-template-columns:51% 47%}.intro{grid-area:1/1/2/3}aside{grid-area:2/2;position:sticky;top:70px;align-self:start}.lens{width:min(40vw,50svh)}#projects{grid-area:2/1}.console{gap:2px}.console>button{width:30px;height:30px}.readout{min-width:0}.dots button{width:17px}.story{padding:12px;overflow-wrap:anywhere}.story h3{font-size:1.25rem}}
+
+.console #pause[hidden]{display:none}.console:has(#pause:not([hidden])) #reset{display:none}
+.console #pause{background:#132945;color:white}.shadow{filter:blur(5px);opacity:.92;inset:82% 15% 6%}
+@media(max-width:380px){.hint{font-size:.72rem}}
 </style>
 <div class="sky"></div><div class="ribbon" aria-hidden="true"><svg viewBox="0 0 1100 900" preserveAspectRatio="none">
 <defs><linearGradient id="fire" x1="0" y1="0" x2="1" y2=".42"><stop stop-color="#ffb442"/><stop offset=".35" stop-color="#ff781f"/><stop offset=".62" stop-color="#e40745"/><stop offset=".82" stop-color="#fa5756"/><stop offset="1" stop-color="#ffbc80"/></linearGradient><linearGradient id="ice" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".55" stop-color="#ffc0b2"/><stop offset="1" stop-color="#f96927"/></linearGradient></defs>
@@ -41,7 +45,7 @@ aside{height:calc(min(84vw,40svh) + 88px);align-items:start;flex:none}
 
 <main><div class="journey"><section class="intro"><div class="meta"><svg width="17" height="19" viewBox="0 0 18 20" fill="none" stroke="#ff6831" stroke-width="1.6"><path d="M9 19Q2 11 2 8a7 7 0 1 1 14 0q0 3-7 11Z"/><circle cx="9" cy="8" r="2.4"/></svg>Alexandria, Egypt</div><h1>Yousef<br>Elmadawy<span class="accent">.</span></h1><p>I build robots and AI tools at Pharos University. As chair of IEEE PUA SIGHT, I lead student teams working on humanitarian technology.</p><div class="buttons"><a class="pill primary" href="#projects">Explore projects</a><a class="pill" href="#contact">Get in touch</a></div></section>
 <aside><figure><div class="lens"><canvas tabindex="0" width="800" height="800"></canvas><div class="shadow"></div></div>
-<div class="console glass"><button id="reset" aria-label="Reset view" title="Reset view"><svg viewBox="0 0 24 24"><path d="M4 4v6h6M4 10a8 8 0 1 1 .6 6"/></svg></button><div class="readout"><b id="modelname"></b><span class="dots"><button aria-label="Show Robotic arm"></button><button aria-label="Show AGRIVOLTEIX"></button><button aria-label="Show Aquanauts"></button><button aria-label="Show 3D printer"></button><button aria-label="Show AUTICARE"></button><button aria-label="Show Restaurant app"></button></span></div><button id="explode" aria-label="Explode model" title="Explode model"><svg viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg></button></div><div class="hint">Scroll to transform <span>·</span> Drag to rotate</div></figure></aside>
+<div class="console glass"><button id="pause" aria-label="Pause models"></button><button id="reset" aria-label="Reset view" title="Reset view"><svg viewBox="0 0 24 24"><path d="M4 4v6h6M4 10a8 8 0 1 1 .6 6"/></svg></button><div class="readout"><b id="modelname"></b><span class="dots"><button aria-label="Show Robotic arm"></button><button aria-label="Show AGRIVOLTEIX"></button><button aria-label="Show Aquanauts"></button><button aria-label="Show 3D printer"></button><button aria-label="Show AUTICARE"></button><button aria-label="Show Restaurant app"></button></span></div><button id="explode" aria-label="Explode model" title="Explode model"><svg viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg></button></div><div class="hint">Scroll to transform <span>·</span> Drag to rotate</div></figure></aside>
 <section id="projects"><h2>Selected projects<span>.</span></h2><article class="story glass"><small>Computer vision · Arduino</small><h3>Color-sorting robotic arm</h3><p>I built a 3D-printed arm and programmed it in C++ to identify an object by color. Sensors and servo motors guide the arm as it picks up the object and moves it to a designated spot.</p><button class="inspect">Explore in 3D</button></article><article class="story glass"><small>Solar agriculture · 2026</small><h3>AGRIVOLTEIX</h3><p>My four-person team built a solar-powered platform that monitors field conditions and simulates farming scenarios off the grid. We were one of six finalists at the IEEE Region 8 Humanitarian Technology Hackathon in Poland, where I gave our five-minute pitch.</p><button class="inspect">Explore in 3D</button></article><article class="story glass"><small>Underwater robotics · 2025</small><h3>Aquanauts</h3><p>I led a team building a remotely operated underwater vehicle with a PVC frame, bilge-pump motors, sensors and a camera. We placed second nationally at SeaPerch Egypt and qualified for the finals in Malaysia.</p><button class="inspect">Explore in 3D</button></article><article class="story glass"><small>Hardware · Marlin</small><h3>Custom 3D printer</h3><p>In a team of six, I worked on the mechanical design, electronics and assembly of an Arduino-based printer. We ran Marlin firmware and tested the machine by printing physical parts.</p><button class="inspect">Explore in 3D</button></article><article class="story glass"><small>AI & accessibility · 2026</small><h3>AUTICARE</h3><p>I co-led and mentored ten people building a learning platform for people with autism and genetic conditions. I worked on the Flutter app, web interface, AI integration and NoSQL backend. We won RoboRAVE Egypt and qualified for the international competition in Japan.</p><button class="inspect">Explore in 3D</button></article><article class="story glass"><small>Product design · Figma</small><h3>Restaurant ordering platform</h3><p>I led a four-person team on an academic prototype for ordering from multiple restaurants. I designed the interface in Figma and helped connect it to the backend.</p><button class="inspect">Explore in 3D</button></article></section></div>
 <section id="highlights"><div class="top"><h2>Highlights<span class="accent">.</span></h2></div><div class="gallery"><article><button class="photo" aria-haspopup="dialog"><img loading="lazy" src="roborave.jpg" alt="AUTICARE team at RoboRAVE Egypt"></button><small>RoboRAVE Egypt · 2026</small><h3>National winners with AUTICARE</h3><p>Our team qualified for the international competition in Japan.</p></article><article><button class="photo" aria-haspopup="dialog"><img loading="lazy" src="poland.jpg" alt="Team ORKA’s IEEE Region 8 finalist certificate"></button><small>IEEE Region 8 · Poland</small><h3>International finalists</h3><p>Team ORKA reached the humanitarian technology hackathon finals with AGRIVOLTEIX.</p></article><article><button class="photo" aria-haspopup="dialog"><img loading="lazy" src="talk.jpg" alt="Speaking at a Humanova and IEEE SIGHT event"></button><small>Humanova × IEEE SIGHT</small><h3>Speaking on campus</h3><p>Sharing our work in humanitarian technology with students in Alexandria.</p></article></div></section>
 <section id="experience"><img class="group" src="team.jpg" alt="Humanova and SIGHT event participants"><div class="top"><h2>Experience</h2></div>
@@ -54,7 +58,7 @@ aside{height:calc(min(84vw,40svh) + 88px);align-items:start;flex:none}
 <footer id="contact"><h2>Get in touch<span class="accent">.</span></h2><a href="mailto:yousefmelmadawy@gmail.com">yousefmelmadawy@gmail.com</a><a class="pill" href="https://www.linkedin.com/in/yousef-elmadawy-44b7bb35a/">LinkedIn</a><button id="copy">Copy email</button></footer>
 
 <dialog><button id="close" aria-label="Close photo">×</button><img alt=""><p></p></dialog>
-<script>const ink=0x142d4d,blue=0x08789f,red=0xc90a38,orange=0xff7816,white=0xfaf4e9,steel=0xa3bacc,dark=0x20293d,green=0x279a79;
+<script>const ink=0x1c3047,blue=0x116587,red=0xb90c32,orange=0xf86a12,white=0xfaf4e9,steel=0xa3bacc,dark=0x20293d,green=0x279a79;
 let parts=[],models=[];
 function box(x,y,z,w,h,d,c,rz=0,rx=0,ry=0,n=0){parts.push({x,y,z,w,h,d,c,rz,rx,ry,n})}
 function cyl(x,y,z,r,h,c,rx=0,rz=0,n=20){box(x,y,z,r*2,h,r*2,c,rz,rx,0,n)}
@@ -77,7 +81,7 @@ box(0,-1.78,0,4.3,.33,3.2,ink);box(0,-1.57,0,4.14,.16,3.05,green);
 for(let x of [-1.6,-1,-.4,.2,.8,1.4]){box(x,-1.41,0,.42,.2,2.8,0x975638);for(let z of [-.96,-.32,.32,.96]){for(let s of [-1,1])box(x+s*.078,-1.17,z,.12,.36,.2,s===1?green:0x90c84a,s*-.58)}}
 for(let x of [-1.4,1.4]){cyl(x,-.23,-.72,.09,2.74,steel);box(x,.0,-.72,.44,.62,.36,orange);box(x,.07,-.52,.32,.22,.06,ink)}
 box(0,1.22,-.24,4.06,.17,2.59,white,0,.42);
-for(let i=-3;i<=3;i++)for(let j=-2;j<=2;j++){let z=j*.49;box(i*.554,1.34-z*.408,-.19+z*.913,.524,.065,.455,(i+j)%2?blue:ink,0,.42)}
+for(let i=-3;i<=3;i++)for(let j=-2;j<=2;j++){let z=j*.49;box(i*.554,1.34-z*.408,-.19+z*.913,.524,.065,.455,(i+j)%2?0x21446a:0x192f52,0,.42)}
 cyl(1.85,.05,1.19,.07,3.32,white);cyl(1.85,1.69,1.19,.2,.28,red);finish();
 // Submersible
 for(let s of [-1,1])for(let t of [-1,1]){
@@ -104,6 +108,94 @@ for(let i=-4;i<=4;i++){let c=i%2?white:red;box(i*.44,1.09,.48,.44,.17,1.68,c,0,.
 box(0,1.58,-.32,3.85,.65,1.77,orange);box(0,1.61,.6,2.24,.42,.12,ink);for(let i=-2;i<=2;i++)box(.36*i,1.61,.68,.19,.19,.06,white,.78);finish()
 
 
+const chromeMetal=0xc1cad4,black=0x101721,brass=0xc38d48,glassBlue=0x164366,light=0x91ecff;
+function detail(i,fn){parts=models[i];fn();parts=[]}
+detail(0,()=>{
+ joints.forEach(([x,y],i)=>{
+ let r=.47-i*.044;
+ for(let t=0;t<6;t++){let a=t*pi/3;cyl(x+Math.cos(a)*r*.63,y+Math.sin(a)*r*.63,.57,.027,.036,chromeMetal,H)}
+ cyl(x,y,.685,r*.17,.02,black,H);
+ if(i){let [u,v]=joints[i-1],dx=x-u,dy=y-v,L=Math.hypot(dx,dy);
+ for(let j=-1;j<=1;j++){let m=.5+j*.075;beam(u+m*dx-.10*dy/L,v+m*dy+.10*dx/L,u+m*dx+.1*dy/L,v+m*dy-.1*dx/L,.424,.039,.035,black)}
+ let a=dy/L*.29,b=-dx/L*.29;beam(u+a,v+b,x+a,y+b,-.14,.076,.12,chromeMetal)
+ }
+ });
+ for(let s of [-1,1]){
+ cyl(1.66+s*.365,.05,.308,.079,.04,steel,H);
+ cyl(1.66+s*.53,-.38,.175,.065,.05,chromeMetal,H);
+ box(1.66+s*.338,-.754,0,.08,.245,.39,black);
+ }
+ for(let i=0;i<12;i++){let a=2*pi*i/12;box(-.62+.84*Math.cos(a),-1.35,.84*Math.sin(a),.042,.146,.067,steel,0,0,-a)}
+ cyl(-.62,-1.99,0,1.27,.07,black)
+});
+detail(1,()=>{
+ for(let i=-3;i<=3;i++)for(let j of [-1,0,1])box(i*.554+j*.139,1.382,-.17,.009,.009,2.404,chromeMetal,0,.42);
+ for(let s of [-1,1]){
+ box(2*s,1.27,-.21,.063,.21,2.64,chromeMetal,0,.42);
+ box(s*1.4,-1.32,-.72,.31,.24,.31,steel);
+ for(let j=0;j<3;j++)box(s*1.4,-.093-.045*j,-.531,.24,.018,.024,black);
+ cyl(s*1.4-.072,.07,-.48,.034,.03,light,H)
+ }
+ for(let i=0;i<4;i++)cyl(1.85,1.28+i*.07,1.19,.14,.033,white);
+ box(0,-1.65,1.61,4.19,.17,.046,steel);
+ for(let s of [-1,1])box(2.085*s,-1.63,0,.095,.22,3.15,steel)
+});
+detail(2,()=>{
+ for(let s of [-1,1]){
+ for(let t of [-1,1]){
+ cyl(1.1*s,0,t*1.33,.415,.045,black,H);
+ cyl(1.1*s,0,t*1.51,.063,.06,chromeMetal,H);
+ for(let i=0;i<8;i++){let a=i*pi/4;cyl(1.1*s+Math.cos(a)*.48,Math.sin(a)*.48,t*1.29,.027,.047,steel,H)}
+ cyl(1.55*s,1.23,t*.58,.291,.12,ink,0,H);
+ cyl(1.63*s,1.23,t*.58,.205,.067,chromeMetal,0,H);
+ }
+ cyl(s*.56,.5,1.06,.169,.36,black,H);cyl(s*.56,.5,1.258,.124,.044,light,H);
+ box(s*1.65,-1.25,0,.23,.18,2.65,dark)
+ }
+ cyl(0,0,1.434,.196,.02,glassBlue,H);cyl(0,0,1.449,.139,.02,black,H);cyl(-.059,.065,1.465,.042,.018,light,H)
+});
+detail(3,()=>{
+ for(let s of [-1,1]){
+ box(1.68*s,0,-.308,.06,3.53,.014,steel);
+ box(1.68*s,-1.21,-.38,.41,.41,.45,dark);
+ for(let t of [-1,1])cyl(s*1.63,t*.2+.56,.018,.08,.064,chromeMetal,H);
+ box(1.2*s,-1.97,.025,.34,.19,2.65,black)
+ }
+ for(let i=0;i<9;i++){let a=i*2*pi/9;box(.27+.202*Math.cos(a),.58+.202*Math.sin(a),.598,.185,.057,.025,steel,a+.5)}
+ box(-1.19,1.23,-.94,.14,1.45,.22,ink);
+ cyl(-1.13,1.44,-1.05,.63,.53,orange,H);
+ for(let s of [-1,1]){cyl(-1.13,1.44,-1.05+s*.291,.72,.073,dark,H);cyl(-1.13,1.44,-1.05+s*.34,.24,.083,chromeMetal,H)}
+ for(let i=0;i<9;i++)box(-1.45+.107*i,-1.835,1.548,.04,.214,.02,black);
+ for(let i=0;i<3;i++)box(.76,-1.69-.079*i,1.615,.7-.12*i,.03,.01,light);
+ cyl(.27,-.088,.19,.083,.17,brass)
+});
+detail(4,()=>{
+ box(0,-1.99,.245,.72,.047,.016,black);
+ cyl(.22,1.99,.264,.047,.022,glassBlue,H);
+ box(1.303,.44,0,.05,.67,.087,chromeMetal);
+ for(let x of [-.53,.53])for(let y of [-.36,-1.29]){
+ box(x,y-.281,.39,.36,.028,.028,white);
+ if(x>0){box(x,y+.09,.455,.17,.047,.022,blue);box(x,y+.09,.455,.047,.17,.022,blue)}
+ else cyl(x,y+.11,.461,.067,.03,red,H)
+ }
+ for(let s of [-1,1]){box(s*1.65,s*.88,.575,.19,.046,.032,red);box(s*1.65,s*.88,.575,.046,.19,.032,red)}
+});
+detail(5,()=>{
+ box(-.39,-.84,.863,.066,.37,.11,brass);
+ box(.78,-.986,.876,1.63,.084,.27,steel);
+ box(.78,-.19,.885,1.46,.058,.067,white);
+ box(-.83,-1.52,1.1,1.46,.1,.55,steel);
+ for(let s of [-1,1]){
+ box(s*1.56,-1.34,.985,.39,.458,.42,0x945032);
+ for(let j=-1;j<=1;j++)box(s*1.56+j*.108,-.994,.98,.146,.39,.21,green,-j*.42)
+ }
+ for(let i=0;i<4;i++)cyl(.32+i*.31,-.865,.966,.09,.158,brass);
+ box(0,1.957,-.31,4.04,.119,1.88,ink);
+ for(let j=0;j<5;j++)cyl(.36*(j-2),1.61,.729,.045,.034,brass,H)
+});
+for(let o of models[1])if(o.h===.36&&o.w===.12){o.leaf=true;o.h=.46;o.w=.166;o.d=.19;o.ry=o.x*1.12+o.z;o.c=o.rz>0?0x6b9e38:0x267749}
+for(let o of models[5])if(o.h===.39){o.leaf=true;o.ry=o.x;o.c=o.rz>0?0x579339:0x196644}
+
 function rotate(x,y,z,a,b,c){
 let X=x*Math.cos(a)-y*Math.sin(a),Y=x*Math.sin(a)+y*Math.cos(a),Z=Y*Math.sin(b)+z*Math.cos(b);
 return [X*Math.cos(c)+Z*Math.sin(c),Y*Math.cos(b)-z*Math.sin(b),Z*Math.cos(c)-X*Math.sin(c)]}
@@ -119,21 +211,108 @@ faces.push(top,bottom);return {verts,faces}}
 
 const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)],cv=$('canvas'),stories=all('.story'),dots=all('.dots button'),reduced=matchMedia('(prefers-reduced-motion: reduce)').matches,small=matchMedia('(max-width:760px)');
 const clamp=x=>Math.min(1,Math.max(0,x)),ease=t=>t*t*t*(t*(6*t-15)+10),mix=(a,b,t)=>a+(b-a)*t;
-let gl=cv.getContext('webgl',{alpha:true,antialias:true}),ctx,buf=new Float32Array(300000),pos=0;
+let gl=cv.getContext('webgl',{alpha:true,antialias:true}),ctx,drawPart,view;
 if(gl){
-let program=gl.createProgram();
-function shader(kind,source){let s=gl.createShader(kind);gl.shaderSource(s,source);gl.compileShader(s);gl.attachShader(program,s)}
-shader(gl.VERTEX_SHADER,'attribute vec3 p;attribute vec3 color;varying vec3 light;void main(){light=color;gl_Position=vec4(p,1.0);}');
-shader(gl.FRAGMENT_SHADER,'precision mediump float;varying vec3 light;void main(){gl_FragColor=vec4(light,1.0);}');
-gl.linkProgram(program);gl.useProgram(program);gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());
-['p','color'].forEach((key,i)=>{let loc=gl.getAttribLocation(program,key);gl.enableVertexAttribArray(loc);gl.vertexAttribPointer(loc,3,gl.FLOAT,false,24,i*12)});
-gl.enable(gl.DEPTH_TEST);gl.depthFunc(gl.LEQUAL)
+const program=gl.createProgram();
+function shader(type,code){let sh=gl.createShader(type);gl.shaderSource(sh,code);gl.compileShader(sh);if(!gl.getShaderParameter(sh,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(sh));gl.attachShader(program,sh)}
+shader(gl.VERTEX_SHADER,`
+attribute vec4 ring;
+attribute vec2 corner;
+uniform vec4 camera,shape;
+uniform vec3 origin,turn;
+varying vec3 normal,position;
+vec2 rot(vec2 a,float r){return mat2(cos(r),sin(r),-sin(r),cos(r))*a;}
+vec3 orient(vec3 a){a.xy=rot(a.xy,turn.x);a.yz=rot(a.yz,turn.y);a.xz=rot(a.xz,-turn.z);return a;}
+vec3 look(vec3 a){a.xz=rot(a.xz,-camera.x);a.yz=rot(a.yz,camera.y);return a;}
+void main(){
+  vec3 h=shape.xyz;
+  float bevel=min(.065,min(min(h.x,h.z),h.y)*.32); float leaf=max(0.,shape.w-1.); bevel=mix(bevel,min(h.x,h.z),leaf);
+  vec2 radii=mix(vec2(bevel),h.xz,min(shape.w,1.));
+  vec2 rim=(h.xz-radii)*corner+(radii-bevel+bevel*ring.z)*ring.xy;
+  float height=mix(sign(ring.w)*(h.y-bevel)+bevel*ring.w,h.y*ring.w,leaf);
+  vec3 point=vec3(rim.x,height,rim.y); vec3 p=look(origin+orient(point));
+  normal=look(orient(vec3(ring.x*ring.z,ring.w,ring.y*ring.z)));
+  position=p;
+  float w=11.-p.z;
+  gl_Position=vec4(p.xy*camera.z*2.+vec2(0.,.05*w),-p.z,w);
+}`);
+shader(gl.FRAGMENT_SHADER,`
+precision highp float;
+varying vec3 normal,position;
+uniform vec4 paint;
+float sq(float x){return x*x;}
+void main(){
+ vec3 N=normalize(normal),V=normalize(vec3(0.,0.,11.)-position),R=reflect(-V,N);
+ float metal=paint.w;
+ float f=pow(1.-clamp(dot(N,V),0.,1.),4.);
+ float key=max(dot(N,normalize(vec3(-.45,.85,.55))),0.);
+ float bounce=max(dot(N,normalize(vec3(.8,.15,.55))),0.);
+ vec3 base=pow(paint.rgb,vec3(2.2));
+ vec3 c=base*(.27+.23*N.y+key*.88+bounce*.29);
+ float band=smoothstep(.22,.45,R.y)*(.35+.65*(1.-smoothstep(.76,.9,R.y)));
+ float soft=exp(-sq((R.x+.55)*5.))*smoothstep(-.4,.65,R.y);
+ float strip=exp(-sq((R.y-.52)*18.))+.65*exp(-sq((R.x-.8)*23.));
+ float rim=pow(max(dot(N,normalize(vec3(.65,.45,-.6))),0.),5.);
+ vec3 env=vec3(.83,.91,1.)*(band*.42+strip*.45+soft*.72)+vec3(1.,.56,.29)*(.16*exp(-sq((R.y+.68)*10.)));
+ c+=env*mix(.093,1.08,metal)+vec3(.85,.92,1.)*(f*.19+rim*.3);
+ c*=.93+.07*smoothstep(-1.8,1.8,position.y);
+ gl_FragColor=vec4(pow(max(c,vec3(.0001)),vec3(.45455)),1.);
+}`);
+gl.linkProgram(program);if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(program));gl.useProgram(program);
+let verts=[],idx=[],N=36;
+for(let side of [-1,1])for(let j=0;j<=3;j++){
+ let t=side*(side<0?3-j:j)*pi/6;
+ for(let i=0;i<N;i++){
+  let quadrant=Math.floor(i/9),a=(quadrant+(i%9)/8)*H;
+  verts.push(Math.cos(a),Math.sin(a),Math.cos(t),side*Math.max(.00001,Math.abs(Math.sin(t))),quadrant===0||quadrant===3?1:-1,quadrant<2?1:-1)
+ }
+}
+for(let j=0;j<7;j++)for(let i=0;i<N;i++){let a=j*N+i,b=j*N+(i+1)%N;idx.push(a,a+N,b,b,a+N,b+N)}
+for(let i=1;i<N-1;i++)idx.push(0,i,i+1,7*N,7*N+i+1,7*N+i);
+gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(verts),gl.STATIC_DRAW);
+gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,new Uint16Array(idx),gl.STATIC_DRAW);
+['ring','corner'].forEach((key,i)=>{let loc=gl.getAttribLocation(program,key);gl.enableVertexAttribArray(loc);gl.vertexAttribPointer(loc,i?2:4,gl.FLOAT,false,24,i*16)});
+let [camera,shape,origin,turn,paint]=['camera','shape','origin','turn','paint'].map(key=>gl.getUniformLocation(program,key));
+gl.enable(gl.DEPTH_TEST);gl.depthFunc(gl.LEQUAL);
+view=(yaw,tilt,zoom)=>{gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.uniform4f(camera,yaw,tilt,zoom,0)};
+drawPart=(a,b,r,k,x,y,z,rz,rx,ry)=>{
+ gl.uniform3f(origin,x,y,z);gl.uniform3f(turn,rz,rx,ry);
+ gl.uniform4f(shape,mix(a.w,b.w,r)*k*.5,mix(a.h,b.h,r)*k*.5,mix(a.d,b.d,r)*k*.5,mix(a.leaf?2:+!!a.n,b.leaf?2:+!!b.n,r));
+ gl.uniform4f(paint,mix(a.rgb[0],b.rgb[0],r),mix(a.rgb[1],b.rgb[1],r),mix(a.rgb[2],b.rgb[2],r),mix(a.metal,b.metal,r));
+ gl.drawElements(gl.TRIANGLES,idx.length,gl.UNSIGNED_SHORT,0)
+}
 }else ctx=cv.getContext('2d');
-function vertex(p,c){buf[pos++]=p[0];buf[pos++]=p[1];buf[pos++]=-p[2]/9;buf[pos++]=c[0];buf[pos++]=c[1];buf[pos++]=c[2]}
-models.forEach(m=>m.forEach((o,i)=>{Object.assign(o,mesh(o));if(!o.n)o.flat=mesh(o,true);o.rgb=[o.c>>16,o.c>>8&255,o.c&255].map(x=>x/255)}));
+
+
+models.forEach(m=>m.forEach((o,i)=>{o.metal=o.c===steel||o.c===chromeMetal||o.c===brass?.89:o.c===ink||o.c===dark?.29:.06;if(!gl){Object.assign(o,mesh(o));if(!o.n)o.flat=mesh(o,true)}o.rgb=[o.c>>16,o.c>>8&255,o.c&255].map(x=>x/255)}));
 let from=0,to=0,progress=0,selected=-1,spin=0,tilt=0,drag=null,exploded=false,spread=0,visible=true,previous=0,dirty=true;
 const reset=$('#reset'),split=$('#explode'),projects=$('#projects'),rib=$('.ribbon'),nav=all('nav a');
 const names=dots.map(b=>b.getAttribute('aria-label').slice(5));
+let homeTime=0,handOff=0,paused=reduced,homeMode=true;
+const pause=$('#pause'),hint=$('.hint');
+function homeControls(){
+ pause.hidden=!homeMode;
+ pause.setAttribute('aria-label',paused?'Play models':'Pause models');
+ pause.title=paused?'Play models':'Pause models';
+ pause.innerHTML=paused?'<svg viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg>':'<svg viewBox="0 0 24 24"><path d="M9 6v12M15 6v12" style="stroke-width:3.5"/></svg>';
+ hint.textContent=homeMode?'Drag to rotate · Select a project':'Scroll to transform · Drag to rotate';
+}
+pause.onclick=()=>{paused=!paused;exploded=false;dirty=true;homeControls()};
+function introPose(){
+ const period=6700,step=Math.floor(homeTime/period)%models.length,next=(step+1)%models.length;
+ const phase=clamp(((homeTime%period)-4790)/1910);
+ // Finish an interrupted morph before blending back to the first project.
+ const nearest=phase<.5?step:next;
+ if(handOff<.3){
+  from=step;to=next;progress=mix(phase,phase<.5?0:1,ease(handOff/.3));
+ }else{
+  from=nearest;to=0;progress=nearest===0?0:clamp((handOff-.3)/.7)
+ }
+ let pick=progress<.5?from:to;
+ if(pick!==selected){selected=pick;controls()}
+}
+
+homeControls();
 function controls(){
   dirty=true;
   split.setAttribute('aria-pressed',exploded);
@@ -159,9 +338,9 @@ function choose(i){
   window.scrollTo({top:anchors()[n],behavior:reduced?'instant':'smooth'})
 }
 reset.onclick=()=>{spin=tilt=0;exploded=false;controls()};
-split.onclick=()=>{exploded=!exploded;controls()};
+split.onclick=()=>{if(homeMode){paused=true;homeControls()}exploded=!exploded;controls()};
 dots.forEach((b,i)=>{b.onclick=()=>choose(i);stories[i].querySelector('button').onclick=()=>{if(i===selected)split.click();else choose(i)}});
-cv.onpointerdown=e=>{cv.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY]};
+cv.onpointerdown=e=>{if(homeMode){paused=true;homeControls()}cv.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY]};
 cv.onpointermove=e=>{if(!drag)return;spin+=(e.clientX-drag[0])*.012;tilt=Math.max(-1,Math.min(1,tilt+(e.clientY-drag[1])*.01));drag=[e.clientX,e.clientY];dirty=true};
 cv.onlostpointercapture=()=>drag=null;
 cv.onkeydown=e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();choose(selected+(e.key==='ArrowLeft'?-1:1))}};
@@ -169,6 +348,16 @@ cv.ondblclick=reset.onclick;
 function scrollScene(){
   let rect=projects.getBoundingClientRect(),mobile=small.matches;
   let offsets=anchors(),y=scrollY;
+  let end=Math.max(80,rect.top+y-(mobile?Math.min(innerWidth*.48,innerHeight*.24)+125:140));
+  let begin=Math.max(0,end-Math.min(end*.88,innerHeight*.6));
+  let wasHome=homeMode;
+  handOff=clamp((y-begin)/(end-begin));homeMode=handOff<1;
+  if(homeMode!==wasHome){homeControls();dirty=true;exploded=false;spread=0}
+  if(homeMode){
+    if(handOff>0){exploded=false;spread=0}
+    introPose();dirty=true;
+    $('figure').style.setProperty('--travel','0%');
+  }else{
   let s=0;
   while(s<offsets.length-2&&y>=offsets[s+1])s++;
   // Hold the completed model around each card centre. Between them, use only scroll distance.
@@ -183,6 +372,7 @@ function scrollScene(){
   from=s;to=s+1;progress=phase;
   if(selected!==active){selected=active;controls()}
   $('figure').style.setProperty('--travel',((s+phase)/(stories.length-1)*100)+'%');
+  }
   document.body.classList.toggle('studying',mobile&&rect.top<Math.max(innerHeight*.51,Math.min(innerWidth*.48,innerHeight*.24)+145)&&rect.bottom>60);
   rib.style.opacity=rect.bottom<innerHeight*.45?'.08':rect.top<innerHeight*.65?'.53':'1';
   if(!reduced)rib.style.transform='translateY('+Math.max(-90,-y*.06)+'px)';
@@ -201,22 +391,25 @@ function frame(t){
 requestAnimationFrame(frame);if(!visible||document.hidden)return;
 let dt=Math.min(48,t-previous);if(dt<14)return;previous=t;
 
+if(homeMode&&!paused&&handOff===0&&!drag){homeTime+=dt;introPose();dirty=true}
 if(!dirty&&Math.abs(spread-Number(exploded))<.001)return;
 dirty=false;
 spread+=((exploded?1:0)-spread)*(reduced?1:1-Math.exp(-dt/120));
 let p=progress,q=p*p*(3-2*p),burst=Math.sin(pi*q);
-let yaw=mix(angle[from],angle[to],q)+spin+burst*.88;
-let elevation=mix(pitch[from],pitch[to],q)+tilt+burst*.17;
+let drift=homeMode&&!reduced?1-ease(handOff):0;
+let yaw=.35*Math.sin(homeTime*.0009)*drift+mix(angle[from],angle[to],q)+spin+burst*.88;
+let elevation=.055*Math.sin(homeTime*.0012)*drift+mix(pitch[from],pitch[to],q)+tilt+burst*.17;
 let norm=mix(zoom[from],zoom[to],q)/(1+burst*.36+spread*.4+Math.abs(tilt)*.1);
 let size=Math.round(cv.clientWidth*Math.min(2.4,Math.max(1.6,devicePixelRatio)));
 if(!size)return;if(cv.width!==size){cv.width=cv.height=size;if(gl)gl.viewport(0,0,size,size)}
-pos=0;let faces=[],A=models[from],B=models[to],amount=Math.max(A.length,B.length);
+if(gl)view(yaw,elevation,norm);let faces=[],A=models[from],B=models[to],amount=Math.max(A.length,B.length);
 for(let i=0;i<amount;i++){
 let a=A[i%A.length],b=B[i%B.length],lag=((37*i)%53)/53,local=clamp(p*1.23-lag*.23),r=local*local*(3-2*local),air=Math.sin(pi*local)**2,theta=i*2.39996+local*1.65;
 let o=a,k=(1-.64*air)*(i>=A.length?r:i>=B.length?1-r:1);if(k<.004)continue;
 let offset=air*(1.65+lag*1.05);
 let x=mix(a.x,b.x,r)*(1+.38*spread)+offset*Math.cos(theta)+.35*spread*Math.cos(i*2.4),y=mix(a.y,b.y,r)*(1+.34*spread)+offset*Math.sin(theta)+.34*spread*Math.sin(i*2.4),z=mix(a.z,b.z,r)*(1+.65*spread)+air*1.5*Math.cos(i*1.2)+spread*.53*Math.sin(i);
 let rz=mix(a.rz,b.rz,r)+air*(i%4),rx=mix(a.rx,b.rx,r)+air*2,ry=mix(a.ry,b.ry,r)+air*3;
+if(gl){drawPart(a,b,r,k,x,y,z,rz,rx,ry);continue}
 let fast=a.flat&&b.flat,src=fast?a.flat:a,dst=fast?b.flat:b;let verts=src.verts.map((v,n)=>{let w=dst.verts[n];let [u,l,j]=rotate(mix(v[0],w[0],r),mix(v[1],w[1],r),mix(v[2],w[2],r),rz,rx,ry);
 let [X,Y,Z]=rotate(x+u*k,y+l*k,z+j*k,0,0,yaw);
 let [xx,yy,zz]=rotate(X,Y,Z,0,elevation,0),f=norm*2/(11-zz);
@@ -226,13 +419,11 @@ let pts=face.map(j=>verts[j]),[u,l,j]=pts,ax=l[3]-u[3],ay=l[4]-u[4],az=l[2]-u[2]
 let nx=ay*bz-az*by,ny=az*bx-ax*bz,nz=ax*by-ay*bx;
 if(nz*(11-u[2])-nx*u[3]-ny*u[4]<=0)continue;
 let len=Math.hypot(nx,ny,nz);nx/=len;ny/=len;nz/=len;
-let L=.73+.44*(-.42*nx+.78*ny+.48*nz),shine=.29*Math.pow(Math.max(0,-nx*.3+ny*.45+nz*.84),20)+.11*Math.pow(1-Math.abs(nz),4);
+let L=.69+.48*(-.42*nx+.78*ny+.48*nz),shine=(.18+.55*mix(a.metal,b.metal,r))*Math.pow(Math.max(0,-nx*.3+ny*.45+nz*.84),20)+.11*Math.pow(1-Math.abs(nz),4);
 let col=o.rgb.map((c,j)=>mix(c,b.rgb[j],r)*L+shine*[1,.93,.87][j]+.01);
-if(gl){for(let j=2;j<pts.length;j++){vertex(u,col);vertex(pts[j-1],col);vertex(pts[j],col)}}
-else faces.push([pts.reduce((s,v)=>s+v[2],0)/pts.length,pts,'rgb('+col.map(v=>Math.round(255*v)).join(',')+')'])
+faces.push([pts.reduce((s,v)=>s+v[2],0)/pts.length,pts,'rgb('+col.map(v=>Math.round(255*v)).join(',')+')'])
 }}
-if(gl){gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.bufferData(gl.ARRAY_BUFFER,buf.subarray(0,pos),gl.DYNAMIC_DRAW);gl.drawArrays(gl.TRIANGLES,0,pos/6)}
-else{ctx.clearRect(0,0,size,size);faces.sort((a,b)=>a[0]-b[0]);ctx.lineWidth=.7;
+if(!gl){ctx.clearRect(0,0,size,size);faces.sort((a,b)=>a[0]-b[0]);ctx.lineWidth=.7;
 for(let [,points,fill] of faces){ctx.fillStyle=ctx.strokeStyle=fill;ctx.beginPath();for(let [x,y] of points)ctx.lineTo((x+1)*size/2,(1-y)*size/2);ctx.closePath();ctx.fill();ctx.stroke()}}
 }
 requestAnimationFrame(frame);
