@@ -1,0 +1,148 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Yousef Elmadawy — AI & Robotics</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;background:#0b0b0c;color:#f6f5f1;font:16px Arial,sans-serif;--o:#ff6831;--line:1px solid #303032}body,h1,h2,p{margin:0}body{max-width:1570px;margin:auto;padding:0 6%}header,nav,.buttons,footer,summary,.row,.top{display:flex;align-items:center;justify-content:space-between}header{height:88px;border-bottom:var(--line)}a{color:inherit;text-decoration:none}nav{gap:36px;color:#ccc;font-size:15px}a:hover,summary:hover,.accent{color:var(--o)}.logo{font-weight:1000;letter-spacing:-3px;font-size:32px}.pill{border:1px solid #646466;border-radius:40px;padding:13px 23px;display:inline-flex;align-items:center;gap:10px;font-size:15px;font-weight:bold}.primary{background:var(--o);border-color:var(--o);color:#120c09}.pill:hover{background:white;color:black;border-color:white}.hero{position:relative;display:flex;align-items:center;min-height:clamp(570px,76vh,810px);padding:72px 0}.intro{z-index:1;pointer-events:none}.intro a{pointer-events:auto}.meta,time,small{font:14px/1.6 'Courier New',monospace;color:#bababa}.meta{display:flex;align-items:center;gap:9px;text-transform:uppercase;letter-spacing:1.6px}h1{font-size:clamp(66px,8.6vw,140px);letter-spacing:-.078em;line-height:.91;margin:28px 0 26px -.05em}p{font-size:17px;line-height:1.65;color:#bbb}.intro p{max-width:460px;width:42vw;font-size:clamp(18px,1.45vw,23px);line-height:1.5}.buttons{justify-content:flex-start;gap:14px;margin-top:34px}.buttons a{padding:16px 24px}figure{margin:0;position:absolute;right:-5%;width:57%;aspect-ratio:1;max-height:100%;display:grid;place-items:center}canvas{width:100%;height:100%;position:absolute;object-fit:contain}button{cursor:pointer;background:#111;border:1px solid #444;border-radius:50%;color:white;width:38px;height:38px;position:absolute;bottom:5%;right:7%;font-size:15px}section:not(.hero),footer{border-top:var(--line);padding:68px 0 90px}h2{font-size:clamp(40px,4.6vw,76px);letter-spacing:-.065em}.top{margin-bottom:38px}details,.row{border-top:var(--line)}summary{list-style:none;padding:27px 0;cursor:pointer;gap:10px}summary::-webkit-details-marker{display:none}summary strong,.row strong{font-size:clamp(23px,2.2vw,35px);letter-spacing:-.04em;flex:1}summary:after{content:'+';font:28px Arial;color:var(--o);margin-left:5vw}details[open] summary:after{content:'−'}details p{max-width:700px;padding-bottom:30px}.row{align-items:baseline;padding:26px 0;gap:24px}.row p{width:52%}time{display:block;margin-top:10px;letter-spacing:0;color:var(--o)}footer{flex-wrap:wrap;gap:30px}footer h2{width:100%}footer a{font-size:clamp(17px,2vw,34px);letter-spacing:-.035em}
+@media(max-width:760px){header{height:70px}nav{gap:16px;font-size:14px}header>.pill{display:none}.hero{flex-direction:column;padding:54px 0 10px;align-items:start;min-height:auto}h1{font-size:16.6vw}.intro p{width:auto}.buttons a{padding:14px 17px;font-size:14px}.buttons{gap:10px;margin-top:25px}figure{position:relative;width:106%;right:3%}summary{display:grid;grid-template-columns:1fr auto;gap:5px}summary:after{grid-column:2;grid-row:1/3}small{grid-column:1}.row{display:block}.row p{width:auto;margin-top:14px}.top{margin-bottom:24px}section:not(.hero),footer{padding:42px 0}.meta{font-size:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+html{background:#fffcf9;color:#102b4b;--o:#bd123b;--line:1px solid #e6deda}body{background:radial-gradient(ellipse at 91% 7%,#ffe6d4,transparent 17%),radial-gradient(ellipse at 6% 17%,#ffeff0,transparent 12%);overflow-x:hidden}
+p,.intro p,nav,small,.meta{color:#465468}.logo{color:var(--o)}.logo span,h1 span{color:#f58020}.pill{border-color:#b4abb0}.primary,header .pill{color:white;border-color:var(--o);background:var(--o)}.pill:hover{background:#102b4b;color:white;border-color:#102b4b}
+.hero{min-height:clamp(540px,72vh,760px)}h1{font-size:clamp(65px,8.6vw,136px)}h1 br+span{color:#ee8017}
+figure{width:46%;right:0;max-height:none;isolation:isolate;overflow:hidden;border-radius:0 0 50% 50%}.portrait{position:absolute;width:96%;height:96%;object-fit:contain;object-position:bottom;bottom:0;z-index:2}.orbit{position:absolute;inset:8% 2% 0;border-radius:50%;background:conic-gradient(from -55deg,#ee7620,#ff9b24 26%,#d71c3b 54%,#aa0a33 82%,#ee7620);transform:rotate(-16deg)}.orbit:before{content:'';position:absolute;inset:6%;border-radius:50%;background:#fff0e4}.orbit:after{content:'';position:absolute;height:10%;width:10%;top:1%;right:22%;background:#00669a;border:6px solid #fff1e4;border-radius:50%}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:2.2vw;margin:0 0 75px}article img{width:100%;aspect-ratio:1.48;object-fit:cover;object-position:50% 37%;border-radius:16px;display:block;margin-bottom:20px}article:last-child img{object-position:50% 12%}article small{color:var(--o);font-weight:bold}h3{font-size:clamp(21px,2vw,32px);margin:9px 0;letter-spacing:-.045em}article p{font-size:16px}.group{width:100%;aspect-ratio:2.9;object-fit:cover;object-position:center 55%;border-radius:18px;margin-bottom:40px}summary small{color:#00628c}footer{border-top:5px solid var(--o)}.meta{letter-spacing:1px}
+@media(max-width:760px){.hero{min-height:0;padding-bottom:32px}h1{font-size:16.6vw}figure{width:90%;align-self:center;margin-top:18px}.gallery{grid-template-columns:1fr;gap:38px;margin-bottom:52px}.group{aspect-ratio:1.8}.intro p{font-size:17px}.buttons{flex-wrap:wrap}header nav{gap:12px}.logo{font-size:27px}}
+
+figure{overflow:visible;border-radius:0;width:50%;right:-2%;margin:0;isolation:auto}
+figure:before{content:"";position:absolute;inset:5%;background:radial-gradient(circle,#ffdac1 1px,transparent 1.6px);background-size:17px 17px;mask-image:radial-gradient(black 32%, transparent 70%)}
+figure:after{content:"";position:absolute;bottom:7%;width:65%;height:11%;background:radial-gradient(ellipse,#75200a30,transparent 68%);z-index:0}
+canvas{inset:0;cursor:grab;touch-action:pan-y;z-index:1}canvas:active{cursor:grabbing}
+figcaption{position:absolute;top:96%;display:flex;gap:12px;align-items:center;color:#173658;font-weight:bold;font-size:15px;z-index:2}
+button{position:static;background:none;border-radius:22px;border:1px solid #dacbc2;color:inherit;width:auto;height:auto;font:inherit;padding:11px 17px}
+#play{height:36px;width:36px;padding:0;color:#bd123b}.tabs{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:34px 0;font-size:14px;font-weight:600}.tabs button[aria-pressed=true],button:hover{background:#bd123b;color:white;border-color:#bd123b}
+.hero{min-height:max(540px,47vw);max-height:840px}.gallery article:nth-child(2) img{object-position:50% 45%}
+@media(min-width:1500px){.hero{min-height:740px}}@media(max-width:760px){.hero{min-height:0;max-height:none;padding:35px 0 20px}figure{width:min(94%,440px);right:0;margin-top:8px}.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;font-size:12px}.tabs button{padding:11px 3px}.intro p{max-width:100%}h1{margin:18px 0}.buttons{margin-top:20px}}
+</style>
+<header><a class="logo" href="#" aria-label="Home">YE<span class="accent">.</span></a><nav><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav><a class="pill" href="Yousef-Elmadawy-CV.pdf" download><svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M10 1v12m-5-5 5 5 5-5M2 13v5h16v-5"/></svg>Download CV</a></header>
+<main><section class="hero"><div class="intro"><div class="meta"><svg width="17" height="19" viewBox="0 0 18 20" fill="none" stroke="#ff6831" stroke-width="1.6"><path d="M9 19Q2 11 2 8a7 7 0 1 1 14 0q0 3-7 11Z"/><circle cx="9" cy="8" r="2.4"/></svg>Alexandria, Egypt</div><h1>Yousef<br>Elmadawy<span class="accent">.</span></h1><p>I study AI at Pharos University and chair IEEE PUA SIGHT. My teams have built everything from an underwater robot to a solar-powered farm monitor.</p><div class="buttons"><a class="pill primary" href="#projects">View projects</a><a class="pill" href="#contact">Get in touch</a></div></div><figure><canvas tabindex="0" width="900" height="900"></canvas><figcaption><button id="play" type="button">Ⅱ</button><span id="modelname"></span></figcaption></figure></section><div class="tabs" role="group" aria-label="Explore 3D projects"><button>Robotic arm</button><button>AGRIVOLTEIX</button><button>Aquanauts</button><button>3D printer</button><button>AUTICARE</button><button>Restaurant app</button></div>
+<section id="projects"><div class="top"><h2>Highlights<span class="accent">.</span></h2></div><div class="gallery"><article><img src="roborave.jpg" alt="AUTICARE team at RoboRAVE Egypt"><small>RoboRAVE Egypt · 2026</small><h3>National winners with AUTICARE</h3><p>Our team qualified for the international competition in Japan.</p></article><article><img src="poland.jpg" alt="Team ORKA’s IEEE Region 8 finalist certificate"><small>IEEE Region 8 · Poland</small><h3>International finalists</h3><p>Team ORKA reached the humanitarian technology hackathon finals with AGRIVOLTEIX.</p></article><article><img src="talk.jpg" alt="Speaking at a Humanova and IEEE SIGHT event"><small>Humanova × IEEE SIGHT</small><h3>Speaking on campus</h3><p>Sharing our work in humanitarian technology with students in Alexandria.</p></article></div><div class="top"><h2>Selected projects</h2></div>
+<details><summary><strong>AGRIVOLTEIX</strong><small>Solar agriculture · 2026</small></summary><p>My four-person team built a solar-powered platform that monitors field conditions and simulates farming scenarios off the grid. We were one of six finalists at the IEEE Region 8 Humanitarian Technology Hackathon in Poland, where I gave our five-minute pitch.</p></details>
+<details><summary><strong>AUTICARE</strong><small>AI & accessibility · 2026</small></summary><p>I co-led and mentored ten people building a learning platform for people with autism and genetic conditions. I worked on the Flutter app, web interface, AI integration and NoSQL backend. We won RoboRAVE Egypt and qualified for the international competition in Japan.</p></details>
+<details><summary><strong>Aquanauts</strong><small>Underwater robotics · 2025</small></summary><p>I led a team building a remotely operated underwater vehicle with a PVC frame, bilge-pump motors, sensors and a camera. We placed second nationally at SeaPerch Egypt and qualified for the finals in Malaysia.</p></details>
+<details><summary><strong>Color-sorting robotic arm</strong><small>Computer vision · Arduino</small></summary><p>I built a 3D-printed arm and programmed it in C++ to identify an object by color. Sensors and servo motors guide the arm as it picks up the object and moves it to a designated spot.</p></details>
+<details><summary><strong>Custom 3D printer</strong><small>Hardware · Marlin</small></summary><p>In a team of six, I worked on the mechanical design, electronics and assembly of an Arduino-based printer. We ran Marlin firmware and tested the machine by printing physical parts.</p></details>
+<details><summary><strong>Restaurant ordering platform</strong><small>Product design · Figma</small></summary><p>I led a four-person team on an academic prototype for ordering from multiple restaurants. I designed the interface in Figma and helped connect it to the backend.</p></details></section>
+<section id="experience"><img class="group" src="team.jpg" alt="Humanova and SIGHT event participants"><div class="top"><h2>Experience</h2></div>
+<div class="row"><strong>IEEE PUA SIGHT<time>Chair · Previously Vice Chair</time></strong><p>I’ve coordinated 30–35 volunteers across projects, research and marketing. I helped two teams prepare for the Region 8 humanitarian hackathon and mentored the AUTICARE team.</p></div>
+<div class="row"><strong>Mill Egypt<time>Founder · September 2026</time></strong><p>I started a B2B recycling marketplace to connect businesses that produce waste with factories and recyclers. I designed a process for collection and pricing that accounts for changes in material prices.</p></div>
+<div class="row"><strong>IEEE PUA Student Branch<time>Public Relations Committee Head · September 2025</time></strong><p>I led around 20 students across four PR teams and coordinated industry talks with Siemens engineers and startup professionals.</p></div>
+<div class="row"><strong>Sprints<time>Student Brand Ambassador · November 2025</time></strong><p>I introduced students at Pharos University to training programs and shared learning opportunities and student discounts.</p></div></section>
+<section><div class="top"><h2>Education & skills</h2></div><div class="row"><strong>Pharos University<time>Alexandria · 2024–2028</time></strong><p>B.Sc. in Computer Science and Artificial Intelligence, majoring in AI. I completed the Sprints Microsoft AI Summer Camp and full-stack web training at D & Partners.</p></div>
+<div class="row"><strong>Tools I work with</strong><p>Python, C++, TensorFlow, PyTorch, scikit-learn, Flutter, React, Node.js, MongoDB, Firebase, Arduino, Git and Figma.</p></div><a class="pill" download href="Yousef-Elmadawy-CV.pdf">Download CV</a></section></main>
+<footer id="contact"><h2>Get in touch<span class="accent">.</span></h2><a href="mailto:yousefmelmadawy@gmail.com">yousefmelmadawy@gmail.com</a><a class="pill" href="https://www.linkedin.com/in/yousef-elmadawy-44b7bb35a/">LinkedIn</a></footer>
+<script>const ink=0x142d4d,blue=0x08789f,red=0xc90a38,orange=0xff7816,white=0xfaf4e9,steel=0xa3bacc,dark=0x20293d,green=0x279a79;
+let parts=[],models=[];
+function box(x,y,z,w,h,d,c,rz=0,rx=0,ry=0,n=0){parts.push({x,y,z,w,h,d,c,rz,rx,ry,n})}
+function cyl(x,y,z,r,h,c,rx=0,rz=0,n=20){box(x,y,z,r*2,h,r*2,c,rz,rx,0,n)}
+function beam(x,y,X,Y,z,w,d,c){box((x+X)/2,(y+Y)/2,z,Math.hypot(X-x,Y-y),w,d,c,Math.atan2(Y-y,X-x))}
+function finish(){models.push(parts);parts=[]}
+const pi=Math.PI,H=pi/2;
+for(let [y,r,h,c] of [[-1.86,1.35,.22,ink],[-1.67,1.22,.18,steel],[-1.54,1.16,.11,red],[-1.35,.84,.3,dark],[-1.14,.79,.18,orange]])cyl(-.62,y,0,r,h,c);
+for(let i=0;i<10;i++)cyl(-.62+Math.cos(i*.628)*1.04,-1.52,Math.sin(i*.628)*1.04,.065,.09,ink);
+let joints=[[-.62,-.84],[-1.52,1.08],[.64,1.8],[1.66,.7]];
+joints.forEach(([x,y],i)=>{
+if(i){let [u,v]=joints[i-1];beam(u,v,x,y,0,.52,.52,ink);for(let s of [-1,1]){beam(u,v,x,y,s*.32,.45,.15,i===2?white:orange);beam(u,v,x,y,s*.405,.085,.02,i===2?red:white)}}
+let r=.47-i*.044;cyl(x,y,0,r,.99,ink,H);
+for(let s of [-1,1]){cyl(x,y,s*.51,r*.77,.09,i%2?red:orange,H);cyl(x,y,s*.58,r*.5,.08,steel,H);cyl(x,y,s*.64,r*.26,.08,ink,H,0,6)}
+});
+box(1.66,.32,0,.34,.65,.36,steel);box(1.66,.05,0,.98,.24,.58,ink);
+for(let s of [-1,1]){beam(1.66+s*.36,0,1.66+s*.54,-.38,0,.15,.32,orange);beam(1.66+s*.54,-.38,1.66+s*.38,-.82,0,.15,.32,dark)}
+box(1.66,-.69,0,.59,.59,.59,red);finish();
+// Solar monitoring station
+box(0,-1.78,0,4.3,.33,3.2,ink);box(0,-1.57,0,4.14,.16,3.05,green);
+for(let x of [-1.6,-1,-.4,.2,.8,1.4]){box(x,-1.41,0,.42,.2,2.8,0x975638);for(let z of [-.96,-.32,.32,.96]){for(let s of [-1,1])box(x+s*.078,-1.17,z,.12,.36,.2,s===1?green:0x90c84a,s*-.58)}}
+for(let x of [-1.4,1.4]){cyl(x,-.23,-.72,.09,2.74,steel);box(x,.0,-.72,.44,.62,.36,orange);box(x,.07,-.52,.32,.22,.06,ink)}
+box(0,1.22,-.24,4.06,.17,2.59,white,0,.42);
+for(let i=-3;i<=3;i++)for(let j=-2;j<=2;j++){let z=j*.49;box(i*.554,1.34-z*.408,-.19+z*.913,.524,.065,.455,(i+j)%2?blue:ink,0,.42)}
+cyl(1.85,.05,1.19,.07,3.32,white);cyl(1.85,1.69,1.19,.2,.28,red);finish();
+// Submersible
+for(let s of [-1,1])for(let t of [-1,1]){
+box(0,s*1.05,t*1.06,3.6,.16,.16,white);box(1.7*s,t*1.05,0,.16,.16,2.2,orange);box(1.7*s,0,t*1.06,.16,2.12,.16,white);
+for(let k of [-1,1])box(1.7*s,k*1.05,t*1.06,.34,.34,.34,red);
+cyl(1.1*s,0,t*.99,.54,.58,ink,H);cyl(1.1*s,0,t*1.3,.44,.06,steel,H);
+for(let i=0;i<3;i++)box(1.1*s,0,t*1.37,.75,.09,.07,dark,i*pi/3);cyl(1.1*s,0,t*1.44,.14,.1,orange,H)}
+for(let s of [-1,1])cyl(0,1.23,s*.58,.28,3.08,orange,0,H);
+box(0,.04,0,1.15,1.13,1.58,blue);box(0,0,.91,.86,.8,.47,dark);cyl(0,0,1.22,.34,.26,steel,H);cyl(0,0,1.38,.25,.1,ink,H);cyl(-.075,.09,1.44,.072,.025,white,H);finish();
+// Printer
+box(0,-1.86,0,3.85,.4,3.08,ink);box(0,-1.61,0,3.64,.09,2.94,red);box(0,-1.39,0,3.2,.16,2.57,steel);
+for(let s of [-1,1]){box(s*1.68,0,-.5,.27,3.68,.36,ink);cyl(s*1.45,.08,-.38,.056,3.58,steel);box(s*1.63,.56,-.28,.47,.62,.54,orange)}
+box(0,1.85,-.5,3.64,.28,.36,ink);box(0,.56,-.12,3.32,.22,.25,steel);box(.27,.55,.19,.89,.86,.58,red);cyl(.27,.58,.5,.32,.15,ink,H);cyl(.27,.58,.61,.15,.12,steel,H);cyl(.27,.0,.19,.14,.24,orange);
+for(let i=0;i<14;i++)cyl(.27,-1.26+.079*i,.19,.5+.1*Math.sin(i*.48),.078,orange,0,0,8);
+box(.9,-1.78,1.57,1.1,.35,.08,blue);cyl(1.62,-1.78,1.59,.14,.12,white,H);finish();
+// Mobile learning
+function phone(){box(0,0,0,2.58,4.48,.32,ink);box(0,0,.18,2.36,4.22,.08,white);box(0,1.99,.24,.74,.13,.04,ink);box(-1.32,.71,0,.08,.73,.12,red)}
+phone();for(let s of [-1,1])box(0,.95,.31,s===1?1.3:.46,s===1?.46:1.3,.12,red);
+for(let x of [-.53,.53])for(let y of [-.36,-1.29]){box(x,y,.31,.94,.79,.13,x*y>0?blue:orange);cyl(x,y+.09,.41,.15,.07,white,H);box(x,y-.19,.41,.52,.07,.05,white)}
+for(let s of [-1,1]){box(1.67*s,s*.88,.35,.82,.82,.24,red,0,0,s*.36);cyl(1.67*s,s*.88,.54,.2,.07,white,H)}finish();
+// Restaurant marketplace
+box(0,-1.68,0,4,.22,2.62,ink);box(0,-.25,-.22,3.62,2.68,1.86,white);box(-.83,-.53,.76,1.27,2.07,.12,ink);box(-.85,-.26,.84,1.04,1.17,.1,blue);box(.79,-.21,.79,1.44,1.48,.12,blue);box(.79,-.21,.87,.085,1.48,.08,white);
+for(let i=-4;i<=4;i++){let c=i%2?white:red;box(i*.44,1.09,.48,.44,.17,1.68,c,0,.39);box(i*.44,.62,1.25,.44,.36,.16,c);cyl(i*.44,.45,1.25,.16,.43,c,0,H)}
+box(0,1.58,-.32,3.85,.65,1.77,orange);box(0,1.61,.6,2.24,.42,.12,ink);for(let i=-2;i<=2;i++)box(.36*i,1.61,.68,.19,.19,.06,white,.78);finish()
+
+
+const cv=document.querySelector('canvas'),ctx=cv.getContext('2d'),buttons=[...document.querySelectorAll('.tabs button')],cards=[...document.querySelectorAll('details')],order=[3,0,2,4,1,5],label=document.querySelector('#modelname'),toggle=document.querySelector('#play'),reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let index=0,dest=0,begin=-5000,idle=performance.now(),play=!reduced,spin=0,tilt=0,drag=null,lastFrame=-100,active=true;
+const clamp=v=>Math.max(0,Math.min(1,v)),mix=(a,b,t)=>a+(b-a)*t,smooth=t=>t*t*(3-2*t);
+function rotate(x,y,z,a,b,c){
+let X=x*Math.cos(a)-y*Math.sin(a),Y=x*Math.sin(a)+y*Math.cos(a),Z=Y*Math.sin(b)+z*Math.cos(b);
+return [X*Math.cos(c)+Z*Math.sin(c),Y*Math.cos(b)-z*Math.sin(b),Z*Math.cos(c)-X*Math.sin(c)]}
+function mesh(o){
+let n=o.n||4,verts=[],faces=[];
+for(let j of [-1,1])for(let i=0;i<n;i++){
+let a=i*pi*2/n;verts.push([o.w*.5*(o.n?Math.cos(a):[1,-1,-1,1][i]),j*o.h*.5,o.d*.5*(o.n?Math.sin(a):[1,1,-1,-1][i])])}
+let top=[],bottom=[];
+for(let i=0;i<n;i++){let k=(i+1)%n;faces.push([i,i+n,k+n,k]);bottom.push(i);top.unshift(i+n)}
+faces.push(top,bottom);return {verts,faces}}
+models.flat().forEach(o=>Object.assign(o,mesh(o)));
+let names=order.map(i=>cards[i].querySelector('strong').textContent);
+function controls(){toggle.textContent=play?'Ⅱ':'▶';toggle.setAttribute('aria-label',play?'Pause automatic transitions':'Play automatic transitions');buttons.forEach((el,i)=>el.setAttribute('aria-pressed',i===dest));label.textContent=names[dest];cv.setAttribute('aria-label','3D model: '+names[dest]+'. Drag to rotate.')}
+function select(i,auto=false){
+if(!auto)play=false;
+if(index!==dest)index=dest;
+dest=(i+models.length)%models.length;begin=performance.now();idle=begin;spin=tilt=0;if(reduced)index=dest;controls()}
+buttons.forEach((el,i)=>el.onclick=()=>select(i));
+toggle.onclick=()=>{play=!play;idle=performance.now();controls()};
+cards.forEach((el,j)=>el.ontoggle=()=>{if(el.open)select(order.indexOf(j))});
+cv.onpointerdown=e=>{drag=[e.clientX,e.clientY];cv.setPointerCapture(e.pointerId);play=false;controls()};
+cv.onpointermove=e=>{if(!drag)return;spin+=(e.clientX-drag[0])*.014;tilt=Math.max(-1,Math.min(1,tilt+(e.clientY-drag[1])*.01));drag=[e.clientX,e.clientY]};
+cv.onlostpointercapture=()=>drag=null;cv.onkeydown=e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();select(dest+(e.key==='ArrowLeft'?-1:1))}};
+function draw(t){
+requestAnimationFrame(draw);
+if(!active||t-lastFrame<25)return;lastFrame=t;
+if(play&&t-idle>6100)select(dest+1,true);
+let p=index===dest?1:clamp((t-begin)/1650),q=smooth(p),A=models[index],B=models[dest];
+let yaw=mix([-.46,-.54,-.55,-.45,-.35,-.52][index],[-.46,-.54,-.55,-.45,-.35,-.52][dest],q)+spin+(play?.23*Math.sin(t*.00069):0)+Math.sin(q*pi)*1.4;
+let pitch=tilt+mix([.29,.39,.31,.29,.15,.32][index],[.29,.39,.31,.29,.15,.32][dest],q);
+let size=Math.round(Math.min(1500,cv.clientWidth*(devicePixelRatio||1)*1.4));if(!size)return;if(cv.width!==size)cv.width=cv.height=size;
+ctx.clearRect(0,0,size,size);
+let faces=[];
+for(let i=0;i<Math.max(A.length,B.length);i++){
+let a=A[i%A.length],b=B[i%B.length],r=smooth(clamp(p*1.28-.28*((i*37)%47)/47)),burst=Math.sin(pi*r),angle=i*2.39996;
+let o=r<.5?a:b,scale=(1-.66*burst)*(i>=A.length?r:i>=B.length?1-r:1);if(scale<.005)continue;
+let x=mix(a.x,b.x,r)+burst*1.97*Math.cos(angle),y=mix(a.y,b.y,r)+burst*1.97*Math.sin(angle),z=mix(a.z,b.z,r)+burst*1.8*Math.sin(i*5);
+let v=o.verts.map(v=>{let [u,l,k]=rotate(...v,o.rz+burst*(angle%4),o.rx+burst*2,o.ry+burst*3);
+let [X,Y,Z]=rotate(x+u*scale,y+l*scale,z+k*scale,0,0,yaw);
+let [xx,yy,zz]=rotate(X,Y,Z,0,pitch,0),f=size*mix([1.88,1.53,1.81,1.58,1.78,1.67][index],[1.88,1.53,1.81,1.58,1.78,1.67][dest],q)/(11-zz)/(1+.53*Math.sin(q*pi));
+return [xx*f+size*.5,size*.48-yy*f,zz,xx,yy]});
+for(let face of o.faces){
+let [u,l,k]=face.map(i=>v[i]),ax=l[3]-u[3],ay=l[4]-u[4],az=l[2]-u[2],bx=k[3]-u[3],by=k[4]-u[4],bz=k[2]-u[2];
+let nx=ay*bz-az*by,ny=az*bx-ax*bz,nz=ax*by-ay*bx;
+if(nz*(11-u[2])-nx*u[3]-ny*u[4]<=0)continue;
+let L=.79+.37*(-.43*nx+.76*ny+.54*nz)/Math.hypot(nx,ny,nz);
+let pts=face.map(i=>v[i]);faces.push([pts.reduce((s,p)=>s+p[2],0)/pts.length,pts,'rgb('+[o.c>>16,o.c>>8&255,o.c&255].map(c=>Math.round(c*L+3)).join(',')+')'])}}
+faces.sort((a,b)=>a[0]-b[0]);ctx.lineWidth=.65;
+for(let [,points,fill] of faces){ctx.fillStyle=ctx.strokeStyle=fill;ctx.beginPath();for(let point of points)ctx.lineTo(point[0],point[1]);ctx.closePath();ctx.fill();ctx.stroke()}
+if(p===1)index=dest}
+new IntersectionObserver(([e])=>active=e.isIntersecting).observe(cv);controls();requestAnimationFrame(draw);
+
+
+
+</script></html>
